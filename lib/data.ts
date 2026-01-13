@@ -127,7 +127,6 @@ export const skillsData = [
   'JavaScript',
   'jQuery',
   'TypeScript',
-  'Next.js',
   'React',
   'React Native',
   'Tailwind',
