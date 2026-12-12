@@ -31,6 +31,17 @@ export const links = [
 
 export const experiencesData = [
   {
+    title: 'Software Engineer',
+    location: 'Bursa, Türkiye',
+    companyName: 'Elektroteks Mattress Machinery',
+    companyLink: '',
+    description: 'Building monitoring and dashboard applications.',
+    portfolioLink: '',
+    detail: '',
+    icon: React.createElement(CgWorkAlt),
+    date: '04/2026 - Present',
+  },
+  {
     title: 'Front-End Developer',
     location: 'Bursa, Türkiye',
     companyName: 'END Çözüm',
@@ -54,6 +65,17 @@ export const experiencesData = [
     date: '07/2021 - 04/2022',
   },
   {
+    title: '(MSc) Energy Systems Engineering',
+    location: 'Bursa, Türkiye',
+    companyName: 'Bursa Technical University',
+    companyLink: 'https://www.btu.edu.tr/en',
+    description: 'Master of Science with thesis. Coursework includes Artificial Neural Networks & Deep Learning, Energy Storage Technologies and Electric Vehicle Technologies.',
+    portfolioLink: '',
+    detail: '',
+    icon: React.createElement(LuGraduationCap),
+    date: '2026 - Present',
+  },
+  {
     title: 'Mechanical Engineering',
     location: 'Opole, Poland',
     companyName: 'Opole University of Technology',
@@ -73,7 +95,7 @@ export const experiencesData = [
     portfolioLink: '',
     detail: 'GPA : 3,09/4 (Honours Degree)',
     icon: React.createElement(LuGraduationCap),
-    date: '2021 - 2015',
+    date: '2015 - 2021',
   },
 ] as const;
 
@@ -128,6 +150,7 @@ export const skillsData = [
   'jQuery',
   'TypeScript',
   'React',
+  'Next.js',
   'React Native',
   'Tailwind',
   'Bootstrap',
@@ -137,4 +160,8 @@ export const skillsData = [
   'GitHub',
   'Figma',
   'UI/UX',
+  'Zod',
+  'i18n',
+  'Web3',
+  'Deep Learning',
 ] as const;

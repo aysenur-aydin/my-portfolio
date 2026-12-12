@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   title: 'Ayşenur | Personal Portfolio',
-  description: 'Ayşenur is a front-end developer',
+  description: 'Ayşenur is a software engineer and Energy Systems Engineering MSc student',
   verification: {
     google: 'E-Pi27P-OhBFlmo_N2piQ-aXOmsp4BeAmXyudqW5oxw',
   },
