@@ -21,11 +21,20 @@ export default function About() {
 
       <p className="mb-3">
         After graduating in <span className="font-medium">Energy Systems Engineering</span>, I decided to follow my
-        passion for programming and became a <span className="font-medium">frontend developer</span>. I enjoy the
+        passion for programming and became a <span className="font-medium">frontend developer</span>. Today I work as a{' '}
+        <span className="font-medium">software engineer at Elektroteks</span>, building monitoring and dashboard
+        applications. I enjoy the
         problem-solving side of coding and love the moment when a solution finally works. My main stacks are{' '}
-        <span className="font-medium underline"> React, JavaScript, and TypeScript</span>. Lately, I’ve been exploring{' '}
-        <span className="font-medium underline">Web3 development</span>, building decentralized applications and gaining
-        hands-on experience through hackathons and community projects.
+        <span className="font-medium underline"> React, JavaScript, and TypeScript</span>. I've also been exploring{' '}
+        <span className="font-medium underline">Web3 development</span>, gaining hands-on experience through
+        hackathons, workshops and community programs.
+      </p>
+
+      <p className="mb-3">
+        I'm currently pursuing a <span className="font-medium">master's degree in Energy Systems Engineering</span> at
+        Bursa Technical University, where I'm also studying{' '}
+        <span className="font-medium underline">artificial neural networks and deep learning</span>. I'm especially
+        interested in where software, AI and energy systems meet.
       </p>
 
       <p>

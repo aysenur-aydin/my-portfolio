@@ -56,9 +56,9 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0 }}
       >
         <span className="font-bold">Hello, I'm Ayşenur</span>. I'm a{' '}
-        <span className="font-bold">Frontend Developer</span>. I build modern interfaces with{' '}
-        <span className="underline">JavaScript, React & TypeScript</span>, and I'm also exploring{' '}
-        <span className="font-bold">Web3 development</span> to create decentralized user experiences.
+        <span className="font-bold">Software Engineer</span>. I build monitoring dashboards and modern interfaces with{' '}
+        <span className="underline">JavaScript, React & TypeScript</span>, and I'm pursuing an{' '}
+        <span className="font-bold">MSc in Energy Systems Engineering</span> while exploring deep learning and Web3.
       </motion.h1>
 
       <motion.div
