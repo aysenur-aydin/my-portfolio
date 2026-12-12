@@ -10,6 +10,10 @@ import ThemeContextProvider from '@/context/theme-context';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://aysenuraydin.com'),
+  alternates: {
+    canonical: '/',
+  },
   title: 'Ayşenur | Personal Portfolio',
   description: 'Ayşenur is a front-end developer',
   verification: {
